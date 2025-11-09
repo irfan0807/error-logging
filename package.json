@@ -1,0 +1,41 @@
+{
+  "name": "tetrabillboard-error-logger",
+  "version": "1.0.0",
+  "description": "Production-ready error logger for frontend applications with backend and AWS S3 support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "npm run clean && tsc",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "error-logger",
+    "error-tracking",
+    "frontend-errors",
+    "error-reporting",
+    "aws-s3",
+    "typescript"
+  ],
+  "author": "Tetrabillboard",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "rimraf": "^5.0.5",
+    "typescript": "^5.3.3"
+  },
+  "peerDependencies": {},
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tetrabillboard/error-logger.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tetrabillboard/error-logger/issues"
+  },
+  "homepage": "https://github.com/tetrabillboard/error-logger#readme"
+}
